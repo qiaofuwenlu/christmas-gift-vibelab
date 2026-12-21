@@ -1,0 +1,2 @@
+# Unity exported runtime assets are binary data; keep Git text heuristics out of them.
+unityLibrary/src/main/assets/** binary
